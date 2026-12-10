@@ -1,9 +1,10 @@
-# Project UAS NLP — Klasifikasi Intent Pertanyaan Mahasiswa FST
+# Project UAS NLP — Klasifikasi Intent Pertanyaan Mahasiswa FAST
 
 **Mahasiswa:** I Gede Sathya Adi Wijaya (2313231015)  
 **Mata kuliah:** Pemrosesan Bahasa Alami (MKP04)  
 **Dosen:** I Made Anom Mahartha Dinata, S.Kom., M.Kom.  
 **Universitas:** UHN I Gusti Bagus Sugriwa Denpasar
+**Fakultas:** Informatika
 
 Kelanjutan proyek UTS: pipeline offline (latih & evaluasi model) + pipeline online (inferensi pada input baru, log, umpan balik).
 
