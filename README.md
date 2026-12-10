@@ -1,4 +1,6 @@
-# Project UAS NLP — Klasifikasi Intent Pertanyaan Mahasiswa FAST
+# Project UAS NLP – Klasifikasi Intent Pertanyaan Mahasiswa FAST
+
+**Judul lengkap:** Klasifikasi Intent Pertanyaan Mahasiswa pada Layanan Informasi Akademik Fakultas Sains dan Teknologi Menggunakan TF-IDF dan Support Vector Machine (SVM)
 
 **Mahasiswa:** I Gede Sathya Adi Wijaya (2313231015)  
 **Mata kuliah:** Pemrosesan Bahasa Alami (MKP04)  
