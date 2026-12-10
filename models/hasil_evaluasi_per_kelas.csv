@@ -1,0 +1,8 @@
+intent,precision,recall,f1,support
+lainnya,1.0,1.0,1.0,6
+tanya_administrasi,0.75,1.0,0.8571,6
+tanya_beasiswa,1.0,1.0,1.0,6
+tanya_dosen,1.0,0.6667,0.8,6
+tanya_jadwal,1.0,1.0,1.0,6
+tanya_krs,1.0,1.0,1.0,6
+tanya_nilai,1.0,1.0,1.0,6

@@ -1,0 +1,20 @@
+{
+  "project": "Klasifikasi Intent Pertanyaan Mahasiswa FST",
+  "seed": 42,
+  "selected_model": "svm_linear",
+  "tfidf_params": {
+    "max_features": 3000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95
+  },
+  "split": {
+    "train": 195,
+    "val": 43,
+    "test": 42
+  },
+  "version": "1.0.0"
+}

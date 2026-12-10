@@ -1,0 +1,29 @@
+{
+  "label_to_id": {
+    "lainnya": 0,
+    "tanya_administrasi": 1,
+    "tanya_beasiswa": 2,
+    "tanya_dosen": 3,
+    "tanya_jadwal": 4,
+    "tanya_krs": 5,
+    "tanya_nilai": 6
+  },
+  "id_to_label": {
+    "0": "lainnya",
+    "1": "tanya_administrasi",
+    "2": "tanya_beasiswa",
+    "3": "tanya_dosen",
+    "4": "tanya_jadwal",
+    "5": "tanya_krs",
+    "6": "tanya_nilai"
+  },
+  "labels_ordered": [
+    "lainnya",
+    "tanya_administrasi",
+    "tanya_beasiswa",
+    "tanya_dosen",
+    "tanya_jadwal",
+    "tanya_krs",
+    "tanya_nilai"
+  ]
+}

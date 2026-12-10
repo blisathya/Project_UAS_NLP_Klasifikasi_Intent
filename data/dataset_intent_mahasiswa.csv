@@ -1,0 +1,281 @@
+teks,intent
+"Maaf, Kapan jadwal kuliah semester ini dibagikan?",tanya_jadwal
+Bagaimana prosedur cuti akademik terkait KRS?,tanya_krs
+Info alamat email resmi fakultas apa? tolong,lainnya
+"Mohon info, Apakah sudah ada layanan konseling mahasiswa? ya?",lainnya
+"Maaf, Berapa nominal beasiswa yang diberikan? ya?",tanya_beasiswa
+"Pak/Bu, Jadwal dosen pembimbing skripsi saya kapan kosong? sekarang",tanya_jadwal
+"Maaf, Cara cara daftar beasiswa prestasi? tolong",tanya_beasiswa
+"Maaf, Gimana cara bayar UKT online? dong",tanya_administrasi
+Apakah ada beasiswa untuk mahasiswa berprestasi non-akademik?,tanya_beasiswa
+"Mohon info, Cara jika saya sudah menerima beasiswa lain? dong",tanya_beasiswa
+"Pak/Bu, Prosedur pengajuan surat keterangan aktif kuliah bagaimana? tolong",tanya_administrasi
+"Maaf, Apakah sudah KRS sudah divalidasi dosen wali? segera",tanya_krs
+"Pak/Bu, Saya salah input data di portal, bagaimana perbaikannya? dong",tanya_administrasi
+"Halo, Apakah bisa bayar UKT cicilan? sekarang",tanya_administrasi
+Kapan nilai akhir semester diumumkan?,tanya_nilai
+Bagaimana cara mengajukan cuti akademik?,tanya_administrasi
+Saya belum terima nilai mata kuliah Jaringan Komputer ya?,tanya_nilai
+"Dosen wali saya belum approve KRS, apa yang harus dilakukan?",tanya_krs
+"Halo, Dosen wali saya belum approve KRS, apa yang harus dilakukan? ya?",tanya_krs
+"Pak/Bu, Apakah ada beasiswa penuh untuk S1? dong",tanya_beasiswa
+Apakah ada lowongan magang di perusahaan partner?,lainnya
+"Maaf, Apa ada layanan konseling mahasiswa? ya?",lainnya
+"Permisi, Apakah ada denda keterlambatan pembayaran? ya?",tanya_administrasi
+Apakah ada denda keterlambatan pembayaran?,tanya_administrasi
+"Halo, Kapan nilai akhir semester diumumkan?",tanya_nilai
+"Pak/Bu, Saya belum terima nilai mata kuliah Jaringan Komputer dong",tanya_nilai
+Apakah ada batas waktu input nilai oleh dosen?,tanya_nilai
+"Pak/Bu, Nilai saya di SIAKAD berbeda dengan yang diumumkan dosen segera",tanya_nilai
+"Halo, Cara cara mendapatkan nomor induk mahasiswa sementara? tolong",tanya_administrasi
+"Permisi, Saya ingin tahu tentang program merdeka belajar dong",lainnya
+"Pak/Bu, Di mana saya bisa melihat transkrip nilai sementara? ya?",tanya_nilai
+"Maaf, Kapan periode pengisian KRS dibuka? tolong",tanya_krs
+"Mohon info, Apakah nilai UAS sudah diumumkan?",tanya_nilai
+Apakah ada layanan administrasi online di luar jam kerja?,tanya_administrasi
+"Mohon info, Apakah sudah beasiswa bisa diperpanjang setiap semester? sekarang",tanya_beasiswa
+Mohon info jadwal praktikum laboratorium komputer dong,tanya_jadwal
+Apakah ada jadwal ulang untuk mata kuliah yang bentrok?,tanya_jadwal
+Kapan ujian akhir semester dimulai?,tanya_jadwal
+"Pak/Bu, Kapan pendaftaran beasiswa internal dibuka? segera",tanya_beasiswa
+"Mohon info, Apakah dosen Y sedang cuti? ya?",tanya_dosen
+Nilai tugas besar sudah dikoreksi belum?,tanya_nilai
+"Pak/Bu, Gimana cara mengakses perpustakaan digital?",lainnya
+Cara cara mengurus legalisir ijazah? sekarang,tanya_administrasi
+"Pak/Bu, Apa saja syarat beasiswa KIP Kuliah? ya?",tanya_beasiswa
+"Mohon info, Apakah sudah dosen sudah mengupload materi di LMS? segera",tanya_dosen
+"Permisi, Info workshop atau seminar yang akan datang ada tidak? tolong",lainnya
+Kapan dosen mengadakan office hours? segera,tanya_dosen
+"Permisi, Jadwal kelas IF23B di mana saya bisa lihat? dong",tanya_jadwal
+"Permisi, Batas waktu pengajuan yudisium kapan?",tanya_administrasi
+Bagaimana cara cek nilai UTS saya?,tanya_nilai
+"Maaf, Cara menambah mata kuliah di KRS bagaimana?",tanya_krs
+Berapa nilai minimal untuk lulus mata kuliah ini?,tanya_nilai
+"Permisi, Jadwal sidang skripsi semester ini kapan? dong",tanya_jadwal
+"Permisi, Cara menambah mata kuliah di KRS bagaimana? sekarang",tanya_krs
+"Halo, Apakah sudah penerima beasiswa wajib lapor IPK setiap semester? ya?",tanya_beasiswa
+"Pak/Bu, Jadwal mata kuliah Pemrograman Web hari apa? ya?",tanya_jadwal
+"Saya tidak bisa login untuk isi KRS, bagaimana?",tanya_krs
+"Permisi, Apa ada beasiswa penuh untuk S1? ya?",tanya_beasiswa
+"Saya butuh surat rekomendasi dari dosen, bagaimana caranya?",tanya_dosen
+"Maaf, Jadwal mata kuliah Pemrograman Web hari apa? sekarang",tanya_jadwal
+Apakah ada beasiswa penuh untuk S1?,tanya_beasiswa
+"Maaf, Bagaimana cara bayar UKT online? ya?",tanya_administrasi
+"Mohon info, Cara cara membuat janji temu dengan kaprodi? dong",tanya_dosen
+Siapa dosen pengampu mata kuliah Sistem Operasi?,tanya_dosen
+Mohon info jadwal praktikum laboratorium komputer,tanya_jadwal
+"Halo, Apakah jadwal KKN sudah keluar? sekarang",tanya_jadwal
+"Saya gagal seleksi beasiswa, apakah bisa banding?",tanya_beasiswa
+"Permisi, Kapan ujian akhir semester dimulai? segera",tanya_jadwal
+"Halo, Tolong kirimkan jadwal seminar proposal dong",tanya_jadwal
+"Mohon info, Apakah sudah ada layanan administrasi online di luar jam kerja? segera",tanya_administrasi
+"Halo, Saya ingin tahu tentang program merdeka belajar tolong",lainnya
+"Permisi, Nilai tugas besar sudah dikoreksi belum?",tanya_nilai
+Apakah wifi kampus bisa digunakan di luar jam kuliah?,lainnya
+Apakah penerima beasiswa wajib lapor IPK setiap semester?,tanya_beasiswa
+"Maaf, Dokumen apa saja yang dibutuhkan untuk beasiswa? segera",tanya_beasiswa
+"Permisi, Gimana cara mengakses perpustakaan digital? tolong",lainnya
+Alamat email resmi dosen pembimbing saya apa? dong,tanya_dosen
+"Pak/Bu, Nomor WhatsApp resmi dosen ada tidak? ya?",tanya_dosen
+"Mohon info, Mohon info jam masuk kelas Basis Data sekarang",tanya_jadwal
+"Halo, Saya salah pilih kelas, bagaimana cara ubah KRS? segera",tanya_krs
+"Halo, Gimana cara mengajukan cuti akademik? segera",tanya_administrasi
+"Pak/Bu, Bagaimana prosedur cuti akademik terkait KRS? sekarang",tanya_krs
+Bagaimana cara mengajukan cuti akademik? tolong,tanya_administrasi
+"Permisi, KRS saya tertolak karena SKS kurang, bagaimana solusinya? segera",tanya_krs
+"Permisi, Dosen wali saya siapa ya?",tanya_dosen
+Saya belum terima nilai mata kuliah Jaringan Komputer,tanya_nilai
+"Mohon info, Apakah KRS sudah divalidasi dosen wali? tolong",tanya_krs
+"Maaf, Gimana cara mengajukan cuti akademik? dong",tanya_administrasi
+"Permisi, Apa ada perubahan jadwal kuliah minggu ini? ya?",tanya_jadwal
+Apakah dosen sudah mengisi absensi kehadiran?,tanya_dosen
+Batas waktu pembatalan KRS kapan?,tanya_krs
+Di mana saya bisa melihat transkrip nilai sementara? segera,tanya_nilai
+Info kalender akademik tahun ini di mana bisa dilihat?,lainnya
+Apakah beasiswa bisa diperpanjang setiap semester? tolong,tanya_beasiswa
+"Maaf, Cara prosedur ganti dosen pembimbing?",tanya_dosen
+"Mohon info, Apakah ada jadwal ulang untuk mata kuliah yang bentrok?",tanya_jadwal
+Gimana cara bergabung dengan organisasi mahasiswa? ya?,lainnya
+"Halo, Cara unduh KHS di portal mahasiswa bagaimana? tolong",tanya_nilai
+Apa dosen Y sedang cuti? tolong,tanya_dosen
+"Pak/Bu, Saya gagal seleksi beasiswa, apakah bisa banding? tolong",tanya_beasiswa
+Apa ada lowongan magang di perusahaan partner? dong,lainnya
+Apa ada batasan SKS untuk semester ini? ya?,tanya_krs
+Bagaimana cara daftar beasiswa prestasi?,tanya_beasiswa
+Cara cetak KRS setelah disetujui bagaimana? dong,tanya_krs
+"Maaf, Nomor WhatsApp resmi dosen ada tidak? tolong",tanya_dosen
+Saya belum bisa ambil mata kuliah prasyarat,tanya_krs
+Nomor WhatsApp resmi dosen ada tidak?,tanya_dosen
+Apakah nilai UAS sudah diumumkan?,tanya_nilai
+"Pak/Bu, Apa ada batasan SKS untuk semester ini? tolong",tanya_krs
+"Permisi, Jadwal dosen pembimbing skripsi saya kapan kosong? ya?",tanya_jadwal
+"Pak/Bu, Apakah bisa ambil mata kuliah di luar prodi? tolong",tanya_krs
+Berapa nilai minimal untuk lulus mata kuliah ini? dong,tanya_nilai
+Cara cetak KRS setelah disetujui bagaimana?,tanya_krs
+"Halo, Apakah ada beasiswa untuk mahasiswa berprestasi non-akademik?",tanya_beasiswa
+Bagaimana jika saya sudah menerima beasiswa lain?,tanya_beasiswa
+"Permisi, Apa bisa ambil mata kuliah di luar prodi?",tanya_krs
+"Halo, Cara cara membuat janji temu dengan kaprodi? segera",tanya_dosen
+"Saya ingin usul perbaikan fasilitas kampus, ke mana?",lainnya
+Bagaimana cara menghubungi dosen pembimbing skripsi?,tanya_dosen
+"Permisi, Cara cara bayar UKT online?",tanya_administrasi
+"Halo, Apakah ada kuota penuh untuk mata kuliah pilihan? ya?",tanya_krs
+"Maaf, Nilai saya di SIAKAD berbeda dengan yang diumumkan dosen tolong",tanya_nilai
+"Saya butuh transkrip resmi untuk beasiswa, bagaimana caranya? sekarang",tanya_administrasi
+"Maaf, Tolong kirimkan jadwal seminar proposal segera",tanya_jadwal
+Apakah ada aplikasi mobile untuk mahasiswa?,lainnya
+"Saya butuh transkrip resmi untuk beasiswa, bagaimana caranya?",tanya_administrasi
+"Maaf, Apakah ada lowongan magang di perusahaan partner? dong",lainnya
+"Permisi, Saya belum dapat feedback dari dosen untuk proposal tolong",tanya_dosen
+"Mohon info, Apakah penerima beasiswa wajib lapor IPK setiap semester?",tanya_beasiswa
+Berapa nominal beasiswa yang diberikan?,tanya_beasiswa
+Bagaimana cara membuat janji temu dengan kaprodi?,tanya_dosen
+"Maaf, Kapan nilai akhir semester diumumkan? ya?",tanya_nilai
+Bagaimana prosedur ganti dosen pembimbing?,tanya_dosen
+"Halo, Apakah sudah ada batasan SKS untuk semester ini? dong",tanya_krs
+Apakah boleh minta bimbingan di luar jam kerja?,tanya_dosen
+"Permisi, Kapan presentasi tugas besar dijadwalkan? sekarang",tanya_jadwal
+"Permisi, Kapan jadwal kuliah semester ini dibagikan? ya?",tanya_jadwal
+"Permisi, Mohon info jadwal praktikum laboratorium komputer tolong",tanya_jadwal
+"Pak/Bu, Info alamat email resmi fakultas apa? sekarang",lainnya
+Apa saja fasilitas laboratorium di fakultas?,lainnya
+"Maaf, Apakah sudah nilai UAS sudah diumumkan? tolong",tanya_nilai
+"Permisi, Batas waktu pembatalan KRS kapan? ya?",tanya_krs
+"Mohon info, Alamat email resmi dosen pembimbing saya apa? tolong",tanya_dosen
+Apakah dosen sudah mengupload materi di LMS?,tanya_dosen
+"Maaf, Cara unduh KHS di portal mahasiswa bagaimana? segera",tanya_nilai
+"Pak/Bu, Cara cara mendapatkan nomor induk mahasiswa sementara? ya?",tanya_administrasi
+"Halo, Saya belum dapat feedback dari dosen untuk proposal dong",tanya_dosen
+"Maaf, Beasiswa dari pemerintah daerah bagaimana caranya? sekarang",tanya_beasiswa
+"Pak/Bu, Apa ada jadwal ulang untuk mata kuliah yang bentrok? dong",tanya_jadwal
+Bagaimana prosedur pendaftaran wisuda? segera,lainnya
+"Halo, Dokumen apa saja yang dibutuhkan untuk beasiswa? dong",tanya_beasiswa
+"Maaf, Apa ada aplikasi mobile untuk mahasiswa? dong",lainnya
+"Halo, Mohon info jam masuk kelas Basis Data segera",tanya_jadwal
+"Maaf, Info kalender akademik tahun ini di mana bisa dilihat? ya?",lainnya
+Cara menambah mata kuliah di KRS bagaimana?,tanya_krs
+"Pak/Bu, Apakah ada layanan administrasi online di luar jam kerja? tolong",tanya_administrasi
+"Mohon info, Prosedur pindah prodi atau transfer bagaimana? dong",tanya_administrasi
+Cara menambah mata kuliah di KRS bagaimana? segera,tanya_krs
+"Maaf, Apakah sudah jadwal KKN sudah keluar? tolong",tanya_jadwal
+"Mohon info, Apakah ada batas waktu input nilai oleh dosen? dong",tanya_nilai
+Kapan pendaftaran beasiswa internal dibuka?,tanya_beasiswa
+Gimana cara menghubungi dosen pembimbing skripsi? dong,tanya_dosen
+Batas waktu pengajuan yudisium kapan?,tanya_administrasi
+"Maaf, Prosedur pengajuan surat keterangan aktif kuliah bagaimana? ya?",tanya_administrasi
+"Mohon info, Jadwal mata kuliah Pemrograman Web hari apa? sekarang",tanya_jadwal
+"Halo, Ada info lowongan asisten dosen tidak? segera",lainnya
+"Halo, Cara cara menghubungi staf akademik? dong",lainnya
+Jadwal kelas IF23B di mana saya bisa lihat? ya?,tanya_jadwal
+Info alamat email resmi fakultas apa?,lainnya
+Jadwal kelas IF23B di mana saya bisa lihat?,tanya_jadwal
+"Maaf, Cara cek status pengajuan beasiswa bagaimana?",tanya_beasiswa
+"Permisi, Kapan presentasi tugas besar dijadwalkan? segera",tanya_jadwal
+"Mohon info, Dosen wali saya siapa ya? segera",tanya_dosen
+"Permisi, Apa dosen sudah mengisi absensi kehadiran? dong",tanya_dosen
+"Permisi, Saya butuh surat rekomendasi dari dosen, bagaimana caranya?",tanya_dosen
+"Mohon info, Apakah sudah ada layanan administrasi online di luar jam kerja? tolong",tanya_administrasi
+Syarat IPK minimal untuk beasiswa berapa?,tanya_beasiswa
+Nilai mata kuliah Algoritma belum keluar ya? ya?,tanya_nilai
+"Pak/Bu, Apakah sudah beasiswa bisa diperpanjang setiap semester? tolong",tanya_beasiswa
+Dokumen apa saja yang dibutuhkan untuk beasiswa?,tanya_beasiswa
+"Mohon info, Bagaimana cara mengakses perpustakaan digital? sekarang",lainnya
+"Mohon info, Saya butuh surat keterangan lulus, ke mana harus mengurus? tolong",tanya_administrasi
+"Mohon info, Cara unduh KHS di portal mahasiswa bagaimana? segera",tanya_nilai
+"Mohon info, Apa saja fasilitas laboratorium di fakultas? dong",lainnya
+"Maaf, Cara cara cek nilai UTS saya? tolong",tanya_nilai
+Nilai saya di SIAKAD berbeda dengan yang diumumkan dosen,tanya_nilai
+"Maaf, Cara aktivasi kartu mahasiswa yang hilang bagaimana? sekarang",tanya_administrasi
+"Maaf, Cara cek status pengajuan beasiswa bagaimana? segera",tanya_beasiswa
+"Maaf, Kenapa nilai praktikum saya belum muncul di SIAKAD? tolong",tanya_nilai
+"Pak/Bu, Beasiswa dari pemerintah daerah bagaimana caranya? dong",tanya_beasiswa
+"Halo, Saya butuh surat keterangan lulus, ke mana harus mengurus?",tanya_administrasi
+"Maaf, Dokumen apa saja yang dibutuhkan untuk beasiswa? tolong",tanya_beasiswa
+Jadwal sidang skripsi semester ini kapan?,tanya_jadwal
+"Pak/Bu, Saya butuh surat keterangan lulus, ke mana harus mengurus? tolong",tanya_administrasi
+"Saya salah input data di portal, bagaimana perbaikannya?",tanya_administrasi
+"Halo, Saya belum bisa ambil mata kuliah prasyarat",tanya_krs
+Kapan libur semester genap?,tanya_jadwal
+"Saya butuh transkrip resmi untuk beasiswa, bagaimana caranya? ya?",tanya_administrasi
+"Mohon info, Saya ingin usul perbaikan fasilitas kampus, ke mana? segera",lainnya
+Kenapa nilai praktikum saya belum muncul di SIAKAD?,tanya_nilai
+Apakah bisa ambil mata kuliah di luar prodi?,tanya_krs
+"Saya salah input data di portal, bagaimana perbaikannya? dong",tanya_administrasi
+Gimana cara bergabung dengan organisasi mahasiswa? segera,lainnya
+Bagaimana cara bayar UKT online?,tanya_administrasi
+"Permisi, Apakah sudah boleh minta bimbingan di luar jam kerja? sekarang",tanya_dosen
+"Pak/Bu, Kenapa nilai praktikum saya belum muncul di SIAKAD? sekarang",tanya_nilai
+"Mohon info, Kapan pendaftaran beasiswa internal dibuka?",tanya_beasiswa
+"Permisi, Apakah dosen sudah mengisi absensi kehadiran? tolong",tanya_dosen
+"Mohon info, Cara cara mengurus legalisir ijazah? tolong",tanya_administrasi
+Kapan jadwal kuliah semester ini dibagikan?,tanya_jadwal
+Bagaimana cara mengisi KRS online?,tanya_krs
+Cara unduh KHS di portal mahasiswa bagaimana?,tanya_nilai
+"Maaf, Saya gagal seleksi beasiswa, apakah bisa banding? tolong",tanya_beasiswa
+"Pak/Bu, Jadwal sidang skripsi semester ini kapan? ya?",tanya_jadwal
+"Mohon info, Gimana cara mengurus legalisir ijazah? dong",tanya_administrasi
+"Permisi, Dosen wali saya belum approve KRS, apa yang harus dilakukan? ya?",tanya_krs
+"Pak/Bu, Tolong bantu cek IPK saya semester lalu ya?",tanya_nilai
+Bagaimana prosedur ganti dosen pembimbing? ya?,tanya_dosen
+"Pak/Bu, Cara cara mengisi KRS online? ya?",tanya_krs
+"Pak/Bu, Apa ada denda keterlambatan pembayaran? sekarang",tanya_administrasi
+"Halo, Apa ada perubahan jadwal kuliah minggu ini? segera",tanya_jadwal
+"Halo, Apa ada aplikasi mobile untuk mahasiswa? dong",lainnya
+"Pak/Bu, Kapan ujian akhir semester dimulai? ya?",tanya_jadwal
+"Permisi, Cara cara membuat janji temu dengan kaprodi? sekarang",tanya_dosen
+"Halo, Apa dosen Y sedang cuti? dong",tanya_dosen
+"Permisi, Cara cara menghubungi staf akademik? tolong",lainnya
+Saya belum bisa ambil mata kuliah prasyarat tolong,tanya_krs
+"Permisi, KRS saya tertolak karena SKS kurang, bagaimana solusinya? ya?",tanya_krs
+"Halo, Saya belum bisa ambil mata kuliah prasyarat segera",tanya_krs
+Apa penerima beasiswa wajib lapor IPK setiap semester? dong,tanya_beasiswa
+"Permisi, Nilai tugas besar sudah dikoreksi belum? segera",tanya_nilai
+Batas waktu pembatalan KRS kapan? tolong,tanya_krs
+"Mohon info, Jadwal dosen pembimbing skripsi saya kapan kosong? segera",tanya_jadwal
+"Permisi, Kapan libur semester genap? ya?",tanya_jadwal
+"Halo, Cara cara cek nilai UTS saya? sekarang",tanya_nilai
+"Mohon info, Apakah sudah ada kuota penuh untuk mata kuliah pilihan?",tanya_krs
+Cara cek status pengajuan beasiswa bagaimana?,tanya_beasiswa
+"Maaf, Apakah sudah jadwal KKN sudah keluar?",tanya_jadwal
+Siapa dosen pengampu mata kuliah Sistem Operasi? tolong,tanya_dosen
+Berapa nilai minimal untuk lulus mata kuliah ini? segera,tanya_nilai
+"Mohon info, Info workshop atau seminar yang akan datang ada tidak? tolong",lainnya
+"Mohon info, Apakah ada beasiswa untuk mahasiswa berprestasi non-akademik? segera",tanya_beasiswa
+"Maaf, Cara prosedur pendaftaran wisuda? tolong",lainnya
+Prosedur pengajuan surat keterangan aktif kuliah bagaimana?,tanya_administrasi
+"Halo, Cara cara bergabung dengan organisasi mahasiswa? segera",lainnya
+"Mohon info, Apa nilai bisa diubah setelah finalisasi? tolong",tanya_nilai
+"Halo, Apakah ada layanan konseling mahasiswa? dong",lainnya
+"Pak/Bu, Bagaimana prosedur perbaikan nilai? dong",tanya_nilai
+"Permisi, Kapan periode pengisian KRS dibuka? tolong",tanya_krs
+"Pak/Bu, Nilai mata kuliah Algoritma belum keluar ya? tolong",tanya_nilai
+"Mohon info, Gimana cara menghubungi staf akademik? dong",lainnya
+"Permisi, Apakah sudah dosen sudah mengupload materi di LMS? ya?",tanya_dosen
+"Pak/Bu, Apa saja fasilitas laboratorium di fakultas? tolong",lainnya
+"Pak/Bu, Apa dosen sudah mengisi absensi kehadiran? sekarang",tanya_dosen
+"Halo, Cara cara melihat jadwal ujian tengah semester? sekarang",tanya_jadwal
+"Permisi, Bagaimana cara mendapatkan nomor induk mahasiswa sementara? ya?",tanya_administrasi
+Jadwal konsultasi dosen X kapan? dong,tanya_dosen
+"Permisi, Saya butuh surat rekomendasi dari dosen, bagaimana caranya? sekarang",tanya_dosen
+Berapa nilai minimal untuk lulus mata kuliah ini? ya?,tanya_nilai
+Apakah sudah nilai UAS sudah diumumkan? tolong,tanya_nilai
+"Maaf, Prosedur pengajuan skripsi dan sidang bagaimana? ya?",tanya_administrasi
+"Maaf, Apa ada aplikasi mobile untuk mahasiswa? ya?",lainnya
+"Permisi, Apakah sudah ada jadwal ulang untuk mata kuliah yang bentrok? ya?",tanya_jadwal
+"Permisi, Saya belum dapat feedback dari dosen untuk proposal",tanya_dosen
+"Maaf, Jadwal konsultasi dosen X kapan?",tanya_dosen
+"Pak/Bu, Ada info lowongan asisten dosen tidak?",lainnya
+"Halo, Kapan pengumuman penerima beasiswa? segera",tanya_beasiswa
+Beasiswa dari pemerintah daerah bagaimana caranya?,tanya_beasiswa
+"Pak/Bu, Apa saja syarat beasiswa KIP Kuliah? sekarang",tanya_beasiswa
+"Permisi, Cara cetak KRS setelah disetujui bagaimana? dong",tanya_krs
+"Pak/Bu, Batas waktu pembatalan KRS kapan? segera",tanya_krs
+Cara aktivasi kartu mahasiswa yang hilang bagaimana?,tanya_administrasi
+"Maaf, Apa saja syarat beasiswa KIP Kuliah? dong",tanya_beasiswa
+"Mohon info, Apakah wifi kampus bisa digunakan di luar jam kuliah? segera",lainnya
+Apakah jadwal KKN sudah keluar?,tanya_jadwal
+"Pak/Bu, Bagaimana prosedur ganti dosen pembimbing? ya?",tanya_dosen
+"Pak/Bu, Nilai tugas besar sudah dikoreksi belum? ya?",tanya_nilai
+Kapan periode pengisian KRS dibuka?,tanya_krs
+"Mohon info, Info alamat email resmi fakultas apa? tolong",lainnya
+Apakah KRS sudah divalidasi dosen wali?,tanya_krs

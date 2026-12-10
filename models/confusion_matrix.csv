@@ -1,0 +1,8 @@
+,lainnya,tanya_administrasi,tanya_beasiswa,tanya_dosen,tanya_jadwal,tanya_krs,tanya_nilai
+lainnya,6,0,0,0,0,0,0
+tanya_administrasi,0,6,0,0,0,0,0
+tanya_beasiswa,0,0,6,0,0,0,0
+tanya_dosen,0,2,0,4,0,0,0
+tanya_jadwal,0,0,0,0,6,0,0
+tanya_krs,0,0,0,0,0,6,0
+tanya_nilai,0,0,0,0,0,0,6

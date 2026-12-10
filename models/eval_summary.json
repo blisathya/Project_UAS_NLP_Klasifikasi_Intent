@@ -1,0 +1,156 @@
+{
+  "selected_model": "svm_linear",
+  "model_comparison": {
+    "svm_linear": {
+      "train_time_s": 0.006,
+      "val_macro_f1": 0.976,
+      "test_acc": 0.9524,
+      "test_macro_f1": 0.951
+    },
+    "logreg": {
+      "train_time_s": 0.016,
+      "val_macro_f1": 0.976,
+      "test_acc": 0.9524,
+      "test_macro_f1": 0.951
+    },
+    "nb": {
+      "train_time_s": 0.003,
+      "val_macro_f1": 0.9121,
+      "test_acc": 0.9286,
+      "test_macro_f1": 0.927
+    },
+    "rf": {
+      "train_time_s": 0.551,
+      "val_macro_f1": 1.0,
+      "test_acc": 1.0,
+      "test_macro_f1": 1.0
+    }
+  },
+  "test_macro_f1": 0.951,
+  "test_accuracy": 0.9524,
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      0,
+      4,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      6
+    ]
+  ],
+  "per_class": [
+    {
+      "intent": "lainnya",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "tanya_administrasi",
+      "precision": 0.75,
+      "recall": 1.0,
+      "f1": 0.8571,
+      "support": 6
+    },
+    {
+      "intent": "tanya_beasiswa",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "tanya_dosen",
+      "precision": 1.0,
+      "recall": 0.6667,
+      "f1": 0.8,
+      "support": 6
+    },
+    {
+      "intent": "tanya_jadwal",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "tanya_krs",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    },
+    {
+      "intent": "tanya_nilai",
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 6
+    }
+  ],
+  "labels": [
+    "lainnya",
+    "tanya_administrasi",
+    "tanya_beasiswa",
+    "tanya_dosen",
+    "tanya_jadwal",
+    "tanya_krs",
+    "tanya_nilai"
+  ]
+}
